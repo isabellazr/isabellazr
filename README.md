@@ -1,16 +1,17 @@
-## Hi there 👋
+![Isabella Zeferino Rodrigues — Segurança da Informação](./banner.svg)
 
-<!--
-**isabellazr/isabellazr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudo **Segurança da Informação** e estou em busca de **estágio**. Gosto de transformar tarefas do dia a dia em projetos. Para organizar a pasta de downloads, criei um script em Python para separar os arquivos por tipo. Agora estou explorando também como aplicações funcionam em contêineres.
 
-Here are some ideas to get you started:
+[Vamos conversar pelo LinkedIn ↗](https://www.linkedin.com/in/isabellazrodrigues/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologias que estudo e uso
+
+`Python`  `HTML`  `CSS`  `Docker`  `Kubernetes`
+
+### Projetos em destaque
+
+- [Organizador de Downloads](https://github.com/isabellazr/python-downloads-organizer) — separa documentos, imagens e outros arquivos por extensão com Python.
+- [Santa Bárbara Conectada](https://github.com/isabellazr/santa_barbara_conectada) — protótipo com seis módulos de serviços municipais.
+- [Lista de Decoração da Casa](https://github.com/isabellazr/lista_decoracao_casa) — sincroniza uma lista de compras entre várias pessoas em tempo real.
+
+[Conheça meu portfólio ↗](https://github.com/isabellazr/Portif-lio)
