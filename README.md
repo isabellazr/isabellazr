@@ -1,6 +1,6 @@
 ![Isabella Zeferino Rodrigues — Segurança da Informação](./banner.svg)
 
-Estudo **Segurança da Informação** e estou em busca de **estágio**. Gosto de transformar tarefas do dia a dia em projetos. Para organizar a pasta de downloads, criei um script em Python para separar os arquivos por tipo. Agora estou explorando também como aplicações funcionam em contêineres.
+Estudo **Segurança da Informação** e estou em busca de **estágio em tecnologia**. Gosto de transformar tarefas do dia a dia em projetos. Para organizar a pasta de downloads, criei um script em Python para separar os arquivos por tipo. Agora estou explorando também como aplicações funcionam em contêineres.
 
 [Vamos conversar pelo LinkedIn ↗](https://www.linkedin.com/in/isabellazrodrigues/)
 
